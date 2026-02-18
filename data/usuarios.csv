@@ -1,0 +1,4 @@
+id,nombres,apellidos,username,password,rol,primer_ingreso
+1,Francisco,Murcia,FM1,admin123,ADMIN,False
+2,Juan,Perez,JP1,1234,CLIENTES,False
+3,Maritza,Murcia,MM3,mary123,CLIENTE,False
